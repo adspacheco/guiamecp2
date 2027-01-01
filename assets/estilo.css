@@ -1,4 +1,4 @@
-/* Guia MECP2 · folha de estilo única
+/* Folha de estilo única do site
    Mude as cores aqui, nos tokens. As páginas não têm cor própria. */
 
 @font-face {
@@ -91,9 +91,17 @@ h4 {
   margin: 0 0 var(--e3);
 }
 h1 {
-  font-size: clamp(1.8rem, 1.35rem + 2vw, 2.7rem);
+  /* 7.7vw: "Síndrome de duplicação" cabe em uma linha já em celular de 360 px */
+  font-size: clamp(1.5rem, min(7.7vw, 1.35rem + 2vw), 2.7rem);
   font-weight: 750;
   letter-spacing: -0.015em;
+}
+/* nas páginas de especialidade, o resto do título vem menor, na linha de baixo */
+h1 .complemento {
+  display: block;
+  margin-top: var(--e1);
+  font-size: clamp(1rem, 5vw, 1.7rem);
+  letter-spacing: -0.01em;
 }
 h2 {
   font-size: clamp(1.35rem, 1.2rem + 0.7vw, 1.7rem);
@@ -201,16 +209,11 @@ sup.ref a:hover {
 .marca {
   display: inline-flex;
   align-items: center;
-  gap: 0.6rem;
   color: var(--texto);
   text-decoration: none;
   font-weight: 750;
-  font-size: 1.1rem;
+  font-size: min(1.1rem, 5.2vw); /* o nome inteiro em uma linha no celular */
   min-height: 44px;
-}
-.marca svg {
-  width: 2.3rem;
-  height: 1.1rem;
 }
 .menu ul {
   list-style: none;
@@ -227,7 +230,7 @@ sup.ref a:hover {
   display: flex;
   align-items: center;
   min-height: 44px;
-  padding: 0 0.7rem;
+  padding: 0 clamp(0.4rem, 2.4vw, 0.7rem);
   color: var(--texto);
   text-decoration: none;
   border-radius: 8px;
@@ -398,6 +401,8 @@ main {
   margin-bottom: var(--e2);
 }
 .porta span {
+  display: block;
+  text-wrap: balance;
   color: var(--texto-suave);
 }
 .porta:hover {
@@ -453,6 +458,9 @@ main {
   .duas {
     grid-template-columns: 1fr 1fr;
   }
+}
+.duas > div > :first-child {
+  margin-top: 0;
 }
 .fatos dt {
   font-weight: 700;
@@ -875,6 +883,10 @@ textarea:hover {
   border-radius: 4px;
 }
 
+.so-imprimir {
+  display: none;
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
@@ -895,7 +907,6 @@ textarea:hover {
     color: #000;
   }
   .topo,
-  .rodape,
   .sumario,
   .acoes,
   .trilha,
@@ -904,6 +915,22 @@ textarea:hover {
   }
   main {
     padding: 0;
+  }
+  /* no papel, o rodapé vira só a origem da folha e o aviso de falta de revisão médica */
+  .so-imprimir {
+    display: inline;
+  }
+  .rodape {
+    background: #fff;
+    color: #000;
+    padding: 0;
+    font-size: 0.85rem;
+  }
+  .rodape p {
+    max-width: none;
+    margin: 0;
+    padding-top: 0.4rem;
+    border-top: 1px solid #777;
   }
   .caixa {
     width: 100%;
@@ -969,6 +996,14 @@ textarea:hover {
   a {
     color: #000;
     text-decoration: none;
+  }
+  .fontes {
+    margin-top: 1rem;
+    padding-top: 0.5rem;
+    font-size: 0.78rem;
+  }
+  .fontes li {
+    margin-bottom: 0.15rem;
   }
   .rolar {
     overflow: visible;

@@ -1,8 +1,8 @@
-# Guia MECP2
+# Síndrome de Duplicação do MECP2
 
-Site em português sobre a **síndrome de duplicação do MECP2**, para famílias e para profissionais de saúde, com as fontes de cada informação.
+Site em português sobre a **síndrome de duplicação do MECP2**, para famílias e para profissionais de saúde. Os dados sobre a síndrome trazem o número da fonte.
 
-**Acesse: https://adspacheco.github.io/guiamecp2/**
+**Acesse: https://sindromeduplicacaomecp2.com/**
 
 > O conteúdo ainda não passou por revisão médica. Ele informa e não substitui consulta. Em emergência, ligue 192 (SAMU).
 
