@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ficha médica para imprimir · Guia MECP2</title>
+  <meta name="description" content="Ficha médica para crianças com síndrome de duplicação do MECP2: preencha e imprima. Nada é enviado.">
+  <link rel="icon" href="assets/icone.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/estilo.css">
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<header class="topo">
+  <div class="caixa">
+    <a class="marca" href="index.html"><svg viewBox="0 0 46 22" aria-hidden="true"><rect x="0" y="4" width="10" height="14" rx="3" fill="#8fa5a0"/><rect x="12" y="0" width="10" height="22" rx="3" fill="#0f5d59"/><rect x="24" y="0" width="10" height="22" rx="3" fill="#0f5d59"/><rect x="36" y="4" width="10" height="14" rx="3" fill="#8fa5a0"/></svg> Guia MECP2</a>
+    <nav class="menu" aria-label="Principal">
+      <ul>
+        <li><a href="familias.html">Famílias</a></li>
+        <li><a href="profissionais/index.html">Profissionais</a></li>
+        <li><a href="emergencia.html" class="emerg">Emergência</a></li>
+        <li><a href="direitos.html">Direitos</a></li>
+        <li><a href="pesquisa.html">Pesquisa</a></li>
+        <li><a href="biblioteca.html">Biblioteca</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="conteudo">
+<div class="caixa">
+<h1>Ficha médica da criança</h1>
+<div class="nao-imprimir">
+<p class="lead">Preencha no computador ou no celular e imprima, ou imprima em branco e escreva à mão. Deixe uma cópia na mochila, uma na escola e uma foto no celular.</p>
+<p class="bloco"><b>Nada do que você escrever sai do seu aparelho.</b> A página também não guarda os dados: se fechar antes de imprimir, o texto se perde. Para guardar, escolha “Salvar como PDF” na hora de imprimir.</p>
+<div class="acoes"><button class="botao" type="button" onclick="print()">Imprimir ou salvar em PDF</button></div>
+</div>
+<form class="ficha" onsubmit="return false">
+<p><b>Síndrome de duplicação do MECP2 (Xq28, OMIM 300260).</b> Doença genética rara com alto risco de infecção respiratória grave, aspiração e epilepsia. Pode não demonstrar dor.</p>
+<fieldset><legend>Identificação</legend><div class="grade"><div class="toda"><label for="nome">Nome completo</label><input id="nome" type="text" autocomplete="off"></div>
+<div><label for="nasc">Data de nascimento</label><input id="nasc" type="text" autocomplete="off"></div>
+<div><label for="peso">Peso e data da pesagem</label><input id="peso" type="text" autocomplete="off"></div>
+<div><label for="sus">Cartão SUS</label><input id="sus" type="text" autocomplete="off"></div>
+<div><label for="conv">Convênio e número</label><input id="conv" type="text" autocomplete="off"></div>
+<div><label for="sangue">Tipo sanguíneo</label><input id="sangue" type="text" autocomplete="off"></div>
+<div><label for="atual">Atualizada em</label><input id="atual" type="text" autocomplete="off"></div>
+<div class="toda"><label for="alergia">Alergias (remédio, látex, alimento)</label><textarea id="alergia" rows="2"></textarea></div></div></fieldset>
+<fieldset><legend>Contatos de emergência</legend><div class="grade"><div><label for="r1">Responsável 1 e telefone</label><input id="r1" type="text" autocomplete="off"></div>
+<div><label for="r2">Responsável 2 e telefone</label><input id="r2" type="text" autocomplete="off"></div>
+<div><label for="hosp">Hospital de referência</label><input id="hosp" type="text" autocomplete="off"></div>
+<div><label for="coord">Médico que coordena e telefone</label><input id="coord" type="text" autocomplete="off"></div></div></fieldset>
+<fieldset><legend>Diagnóstico</legend><div class="grade"><div><label for="exame">Exame e data</label><input id="exame" type="text" autocomplete="off"></div>
+<div><label for="tam">Tamanho da duplicação</label><input id="tam" type="text" autocomplete="off"></div>
+<div class="toda"><label for="genes">Genes envolvidos</label><input id="genes" type="text" autocomplete="off"></div>
+<div class="toda"><label for="outros">Outros diagnósticos</label><textarea id="outros" rows="2"></textarea></div></div></fieldset>
+<fieldset><legend>Remédios de uso contínuo</legend><div class="rolar"><table class="empilha preencher"><thead><tr><th scope="col">Remédio</th><th scope="col">Dose</th><th scope="col">Horários</th><th scope="col">Para quê</th></tr></thead><tbody><tr><td data-rotulo="Remédio"><input type="text" autocomplete="off" aria-label="Remédio, linha 1"></td><td data-rotulo="Dose"><input type="text" autocomplete="off" aria-label="Dose, linha 1"></td><td data-rotulo="Horários"><input type="text" autocomplete="off" aria-label="Horários, linha 1"></td><td data-rotulo="Para quê"><input type="text" autocomplete="off" aria-label="Para quê, linha 1"></td></tr><tr><td data-rotulo="Remédio"><input type="text" autocomplete="off" aria-label="Remédio, linha 2"></td><td data-rotulo="Dose"><input type="text" autocomplete="off" aria-label="Dose, linha 2"></td><td data-rotulo="Horários"><input type="text" autocomplete="off" aria-label="Horários, linha 2"></td><td data-rotulo="Para quê"><input type="text" autocomplete="off" aria-label="Para quê, linha 2"></td></tr><tr><td data-rotulo="Remédio"><input type="text" autocomplete="off" aria-label="Remédio, linha 3"></td><td data-rotulo="Dose"><input type="text" autocomplete="off" aria-label="Dose, linha 3"></td><td data-rotulo="Horários"><input type="text" autocomplete="off" aria-label="Horários, linha 3"></td><td data-rotulo="Para quê"><input type="text" autocomplete="off" aria-label="Para quê, linha 3"></td></tr><tr><td data-rotulo="Remédio"><input type="text" autocomplete="off" aria-label="Remédio, linha 4"></td><td data-rotulo="Dose"><input type="text" autocomplete="off" aria-label="Dose, linha 4"></td><td data-rotulo="Horários"><input type="text" autocomplete="off" aria-label="Horários, linha 4"></td><td data-rotulo="Para quê"><input type="text" autocomplete="off" aria-label="Para quê, linha 4"></td></tr><tr><td data-rotulo="Remédio"><input type="text" autocomplete="off" aria-label="Remédio, linha 5"></td><td data-rotulo="Dose"><input type="text" autocomplete="off" aria-label="Dose, linha 5"></td><td data-rotulo="Horários"><input type="text" autocomplete="off" aria-label="Horários, linha 5"></td><td data-rotulo="Para quê"><input type="text" autocomplete="off" aria-label="Para quê, linha 5"></td></tr><tr><td data-rotulo="Remédio"><input type="text" autocomplete="off" aria-label="Remédio, linha 6"></td><td data-rotulo="Dose"><input type="text" autocomplete="off" aria-label="Dose, linha 6"></td><td data-rotulo="Horários"><input type="text" autocomplete="off" aria-label="Horários, linha 6"></td><td data-rotulo="Para quê"><input type="text" autocomplete="off" aria-label="Para quê, linha 6"></td></tr><tr><td data-rotulo="Remédio"><input type="text" autocomplete="off" aria-label="Remédio, linha 7"></td><td data-rotulo="Dose"><input type="text" autocomplete="off" aria-label="Dose, linha 7"></td><td data-rotulo="Horários"><input type="text" autocomplete="off" aria-label="Horários, linha 7"></td><td data-rotulo="Para quê"><input type="text" autocomplete="off" aria-label="Para quê, linha 7"></td></tr><tr><td data-rotulo="Remédio"><input type="text" autocomplete="off" aria-label="Remédio, linha 8"></td><td data-rotulo="Dose"><input type="text" autocomplete="off" aria-label="Dose, linha 8"></td><td data-rotulo="Horários"><input type="text" autocomplete="off" aria-label="Horários, linha 8"></td><td data-rotulo="Para quê"><input type="text" autocomplete="off" aria-label="Para quê, linha 8"></td></tr></tbody></table></div></fieldset>
+<fieldset><legend>Crises epilépticas</legend><div class="grade"><div class="toda"><label for="crise">Como são as crises e quanto duram</label><textarea id="crise" rows="2"></textarea></div>
+<div class="toda"><label for="resg">Remédio de resgate, dose e com quantos minutos usar</label><textarea id="resg" rows="2"></textarea></div>
+<div class="toda"><label for="naocerto">Remédios que não deram certo</label><input id="naocerto" type="text" autocomplete="off"></div></div></fieldset>
+<fieldset><legend>Respiração</legend><div class="grade"><div><label for="sat">Saturação habitual</label><input id="sat" type="text" autocomplete="off"></div>
+<div><label for="vent">Oxigênio, CPAP ou BiPAP (ajustes)</label><input id="vent" type="text" autocomplete="off"></div>
+<div><label for="asp">Aspira secreção? Com que frequência?</label><input id="asp" type="text" autocomplete="off"></div>
+<div><label for="uti">Última pneumonia ou internação na UTI</label><input id="uti" type="text" autocomplete="off"></div></div></fieldset>
+<fieldset><legend>Alimentação e intestino</legend><div class="grade"><div><label for="via">Via (boca, sonda, gastrostomia) e modelo</label><input id="via" type="text" autocomplete="off"></div>
+<div><label for="cons">Consistência segura ou espessante</label><input id="cons" type="text" autocomplete="off"></div>
+<div class="toda"><label for="dieta">Dieta, volume e horários</label><input id="dieta" type="text" autocomplete="off"></div>
+<div class="toda"><label for="evac">Como evacua habitualmente e o que usa</label><input id="evac" type="text" autocomplete="off"></div></div></fieldset>
+<fieldset><legend>Histórico</legend><div class="grade"><div class="toda"><label for="cir">Cirurgias e datas</label><textarea id="cir" rows="2"></textarea></div>
+<div class="toda"><label for="inter">Internações importantes</label><textarea id="inter" rows="2"></textarea></div>
+<div class="toda"><label for="vac">Vacinas: última gripe, covid-19, pneumocócica</label><input id="vac" type="text" autocomplete="off"></div></div></fieldset>
+<fieldset><legend>Como é no dia a dia</legend><div class="grade"><div class="toda"><label for="dor">Como mostra dor ou desconforto</label><textarea id="dor" rows="2"></textarea></div>
+<div><label for="comunica">Como se comunica</label><input id="comunica" type="text" autocomplete="off"></div>
+<div><label for="acalma">O que acalma</label><input id="acalma" type="text" autocomplete="off"></div>
+<div class="toda"><label for="mob">Mobilidade e equipamentos</label><input id="mob" type="text" autocomplete="off"></div>
+<div class="toda"><label for="normal">O que é normal para esta criança (cor, temperatura, movimentos)</label><textarea id="normal" rows="2"></textarea></div></div></fieldset>
+<fieldset><legend>Equipe que acompanha</legend><div class="rolar"><table class="empilha preencher"><thead><tr><th scope="col">Especialidade</th><th scope="col">Nome</th><th scope="col">Telefone</th></tr></thead><tbody><tr><td data-rotulo="Especialidade"><input type="text" autocomplete="off" aria-label="Especialidade, linha 1"></td><td data-rotulo="Nome"><input type="text" autocomplete="off" aria-label="Nome, linha 1"></td><td data-rotulo="Telefone"><input type="text" autocomplete="off" aria-label="Telefone, linha 1"></td></tr><tr><td data-rotulo="Especialidade"><input type="text" autocomplete="off" aria-label="Especialidade, linha 2"></td><td data-rotulo="Nome"><input type="text" autocomplete="off" aria-label="Nome, linha 2"></td><td data-rotulo="Telefone"><input type="text" autocomplete="off" aria-label="Telefone, linha 2"></td></tr><tr><td data-rotulo="Especialidade"><input type="text" autocomplete="off" aria-label="Especialidade, linha 3"></td><td data-rotulo="Nome"><input type="text" autocomplete="off" aria-label="Nome, linha 3"></td><td data-rotulo="Telefone"><input type="text" autocomplete="off" aria-label="Telefone, linha 3"></td></tr><tr><td data-rotulo="Especialidade"><input type="text" autocomplete="off" aria-label="Especialidade, linha 4"></td><td data-rotulo="Nome"><input type="text" autocomplete="off" aria-label="Nome, linha 4"></td><td data-rotulo="Telefone"><input type="text" autocomplete="off" aria-label="Telefone, linha 4"></td></tr><tr><td data-rotulo="Especialidade"><input type="text" autocomplete="off" aria-label="Especialidade, linha 5"></td><td data-rotulo="Nome"><input type="text" autocomplete="off" aria-label="Nome, linha 5"></td><td data-rotulo="Telefone"><input type="text" autocomplete="off" aria-label="Telefone, linha 5"></td></tr><tr><td data-rotulo="Especialidade"><input type="text" autocomplete="off" aria-label="Especialidade, linha 6"></td><td data-rotulo="Nome"><input type="text" autocomplete="off" aria-label="Nome, linha 6"></td><td data-rotulo="Telefone"><input type="text" autocomplete="off" aria-label="Telefone, linha 6"></td></tr></tbody></table></div></fieldset>
+</form>
+<div class="acoes nao-imprimir"><button class="botao" type="button" onclick="print()">Imprimir ou salvar em PDF</button></div>
+</div>
+</main>
+<footer class="rodape">
+  <div class="caixa">
+    <ul>
+      <li><a href="sobre.html">Sobre o site e como ele é feito</a></li>
+      <li><a href="ficha.html">Ficha médica para imprimir</a></li>
+      <li><a href="onde-tratar.html">Centros de doenças raras no SUS</a></li>
+      <li><a href="biblioteca.html">Todas as fontes</a></li>
+    </ul>
+    <p>Este site informa e não substitui consulta. Decisões sobre exames, remédios e doses são da equipe que acompanha a criança. Em emergência, ligue 192 (SAMU).</p>
+    <p>Iniciativa independente de família. Conteúdo ainda sem revisão médica formal. Última checagem das fontes: 1º de janeiro de 2027.</p>
+  </div>
+</footer>
+
+</body>
+</html>
