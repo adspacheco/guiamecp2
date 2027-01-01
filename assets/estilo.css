@@ -734,6 +734,9 @@ td.num {
   .filtros {
     grid-template-columns: 2fr 1fr;
   }
+  .filtros.tres {
+    grid-template-columns: 1.6fr 1fr 1fr;
+  }
 }
 .filtros label,
 .ficha label {
